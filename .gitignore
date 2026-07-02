@@ -1,0 +1,6 @@
+# Thư mục chứa model nặng (thường là .pth, .h5, .pt)
+weights/
+models/
+__pycache__/
+.env
+*.pyc
